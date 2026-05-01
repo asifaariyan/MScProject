@@ -1,0 +1,4 @@
+{
+  "/api/analyze-bulk/route": "app/api/analyze-bulk/route.js",
+  "/page": "app/page.js"
+}
